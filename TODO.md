@@ -1,0 +1,2 @@
+- [x] Update catch block in frontend/src/app/auth/login/page.tsx to use 'unknown' instead of 'any' and add proper error type checking
+- [x] Change Indonesian comment "// atau kemana pun" to English "// or wherever" to fix cSpell errors
